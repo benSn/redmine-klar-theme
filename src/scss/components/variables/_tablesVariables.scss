@@ -1,3 +1,4 @@
+@use "sass:color";
 @use "../../variables" as *;
 
 $tableFontSize:          $fontSizeSm !default;
@@ -9,7 +10,9 @@ $tableHeadBackground:    $colorBgSubtle !default;
 $tableHeadColor:         $colorTextMuted !default;
 $tableHeadFontSize:      $fontSizeXs !default;
 $tableHeadFontWeight:    $fontWeightMedium !default;
-$tableRowHoverBackground: $colorBgSubtle !default;
+// Zebrastreifen (Fork): jede zweite Zeile dezent grau, Hover eine Stufe dunkler
+$tableRowStripeBackground: $colorBgMuted !default;
+$tableRowHoverBackground: color.mix($neutral100, $neutral200, 50%) !default;
 $tableGroupBackground:   $colorBgCard !default;
 // Gruppierte Listen: Abstand vor jeder Gruppe, Schrift des Gruppenkopfs
 $tableGroupGap:          $spaceLg !default;

@@ -25,6 +25,7 @@
 @use "../mixins" as *;
 @use "variables/mobileVariables" as *;
 @use "../pages/variables/prioritiesVariables" as *;
+@use "../components/variables/tablesVariables" as *;
 
 $listTables: "table.list.issues, table.list.time-entries";
 
@@ -396,6 +397,11 @@ $redundantColumns: status, assigned_to, project, tracker, author, category, fixe
         background-color: $colorBgCard;
         border-right: $borderWidth solid $colorBorder;
         border-left: $borderWidth solid $colorBorder;
+      }
+
+      // Zebrastreifen wie in ungruppierten Listen
+      > tbody > tr.even {
+        background-color: $tableRowStripeBackground;
       }
 
       > tbody > tr.group + tr:not(.group) {

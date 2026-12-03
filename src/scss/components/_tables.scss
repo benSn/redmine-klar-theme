@@ -102,16 +102,27 @@ table.list td.buttons {
   text-align: right;
 }
 
-// Zebrastreifen entfernen, dezenter Hover
+// Zebrastreifen in dezentem Grau statt Redmines eigenen Farben; gleiche
+// Struktur wie bei Redmine: Listen mit .odd-even folgen den Zeilenklassen
+// (Tickets: je Gruppe neu gezählt), alle anderen der Zeilenposition.
+// In .box setzt Redmine beide Zeilen weiß – dort eigene Regel.
 table.list:not(.odd-even) tbody tr:nth-child(odd),
-table.list:not(.odd-even) tbody tr:nth-child(even),
-.odd, .even {
+.odd {
   background-color: transparent;
+}
+
+table.list:not(.odd-even) tbody tr:nth-child(even),
+.box table.list:not(.odd-even) tbody tr:nth-child(even),
+.even,
+.box .even {
+  background-color: $tableRowStripeBackground;
 }
 
 table.list:not(.odd-even) tbody tr:nth-child(odd):hover,
 table.list:not(.odd-even) tbody tr:nth-child(even):hover,
-.odd:hover, .even:hover {
+.box table.list:not(.odd-even) tbody tr:nth-child(even):hover,
+.odd:hover, .even:hover,
+.box .even:hover {
   background-color: $tableRowHoverBackground;
 }
 
@@ -232,6 +243,11 @@ $groupedList: "table.list:has(> tbody > tr.group)";
     &:last-child {
       border-bottom-right-radius: $tableRadius;
     }
+  }
+
+  // Zebrastreifen über die Zellen (je Gruppe neu gezählt)
+  > tbody > tr.even > td {
+    background-color: $tableRowStripeBackground;
   }
 
   // Hover über die Zellen (die Zeile selbst hat keine Fläche mehr)

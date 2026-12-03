@@ -768,6 +768,9 @@
     border-right: 1px solid #e5e5e5;
     border-left: 1px solid #e5e5e5;
   }
+  table.list.issues:has(> tbody > tr.group) > tbody > tr.even, table.list.time-entries:has(> tbody > tr.group) > tbody > tr.even {
+    background-color: #f5f5f5;
+  }
   table.list.issues:has(> tbody > tr.group) > tbody > tr.group + tr:not(.group), table.list.time-entries:has(> tbody > tr.group) > tbody > tr.group + tr:not(.group) {
     border-top: 1px solid #e5e5e5;
     border-radius: 10px 10px 0 0;
