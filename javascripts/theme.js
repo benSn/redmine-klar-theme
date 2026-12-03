@@ -626,6 +626,11 @@
     });
   }
 
+  // src/js/brandingColors.js
+  function claimBrandingColors() {
+    document.documentElement.setAttribute("data-branding-colors", "theme");
+  }
+
   // src/js/theme.js
   function init() {
     insertHeaderLogo();
@@ -638,6 +643,7 @@
     enhanceDialogs();
   }
   claimBrandingLogo();
+  claimBrandingColors();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {

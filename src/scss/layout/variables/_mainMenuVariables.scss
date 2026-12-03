@@ -12,7 +12,7 @@ $mainMenuFontSize:             $fontSizeBase !default;
 $mainMenuItemColor:            $colorTextSecondary !default;
 $mainMenuItemHoverColor:       $colorTextPrimary !default;
 $mainMenuItemHoverBackground:  $colorActiveBg !default;
-$mainMenuSelectedColor:        $colorTextInverse !default;
-$mainMenuSelectedBackground:   $colorBgInverse !default;
+$mainMenuSelectedColor:        $colorPrimaryText !default;
+$mainMenuSelectedBackground:   $colorPrimary !default;
 $mainMenuChildrenWidth:        200px !default;
 $mainMenuChildrenOffset:       $spaceXs !default;   // Abstand "+" → Untermenü
