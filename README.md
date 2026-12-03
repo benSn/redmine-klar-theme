@@ -145,6 +145,11 @@ yellow tile with the first letter of the application title is shown.
 **Favicon:** Klar ships its own mark (`favicon/favicon.ico`). A custom favicon can be
 uploaded with the redmine-branding plugin.
 
+**Colours:** with the redmine-branding plugin (from the version with colour settings)
+a primary colour replaces Klar's near-black on primary buttons, the "Apply" button of
+filters and the selected project menu item; trackers can get a colour and are then
+shown as a coloured badge in the tracker column. Without the plugin nothing changes.
+
 **Profile pictures:** with the plugin
 [redmine-avatars](https://github.com/stbt-de/redmine-avatars) users upload their own
 picture instead of using Gravatar; Klar shows it round like the initials.

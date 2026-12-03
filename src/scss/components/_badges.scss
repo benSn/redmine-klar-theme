@@ -52,3 +52,19 @@ div.issue span.private,
 div.journal span.private {
   font-size: $badgeFontSize;
 }
+
+// Tracker-Spalte mit Farbe (Plugin redmine-branding, Administration →
+// Branding): Name als Pille in der Farbe des Trackers. Die Farben setzt
+// das Plugin als CSS-Variablen je Tracker.
+.branding-tracker {
+  display: inline-flex;
+  align-items: center;
+  padding: $badgePaddingY $badgePaddingX;
+  font-size: $badgeFontSize;
+  font-weight: $badgeFontWeight;
+  line-height: $lineHeightBase;
+  white-space: nowrap;
+  color: var(--branding-tracker-text, #{$colorTextSecondary});
+  background: var(--branding-tracker, #{$colorBgMuted});
+  border-radius: $badgeRadius;
+}

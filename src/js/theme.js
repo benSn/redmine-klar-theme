@@ -16,6 +16,7 @@
 //   issueListMobile.js    Ticketliste mobil: ohne Doppeltes, Auswahl auf Wunsch
 //   myPageAddBlock.js     Meine Seite: "Hinzufügen" als ein Knopf
 //   dialogs.js            Dialoge: "Schließen" übersetzt, Kontextmenü zu
+//   brandingColors.js     Farben des Plugins redmine-branding selbst darstellen
 // =============================================================================
 
 import { claimBrandingLogo, insertHeaderLogo } from './headerLogo.js';
@@ -26,6 +27,7 @@ import { collapseQueryFilters } from './queryFilters.js';
 import { enhanceIssueListMobile } from './issueListMobile.js';
 import { labelMyPageAddBlock } from './myPageAddBlock.js';
 import { enhanceDialogs } from './dialogs.js';
+import { claimBrandingColors } from './brandingColors.js';
 
 function init() {
   insertHeaderLogo();
@@ -40,6 +42,7 @@ function init() {
 
 // Logo stellt das Theme selbst dar (Plugin redmine_branding fügt dann keins ein)
 claimBrandingLogo();
+claimBrandingColors();
 
 // Script steht im <head>: erst starten, wenn das HTML da ist
 if (document.readyState === 'loading') {

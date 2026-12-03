@@ -335,19 +335,19 @@
   }
 
   > a.icon-checked {
-    color: $colorTextInverse;
-    background-color: $neutral900;
+    color: $colorPrimaryText;
+    background-color: $colorPrimary;
 
     svg.icon-svg {
-      stroke: $colorTextInverse;
+      stroke: $colorPrimaryText;
     }
 
     &:hover {
-      color: $colorTextInverse;
-      background-color: $neutral700;
+      color: $colorPrimaryText;
+      background-color: $colorPrimaryHover;
 
       svg.icon-svg {
-        stroke: $colorTextInverse;
+        stroke: $colorPrimaryText;
       }
     }
   }
