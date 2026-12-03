@@ -940,6 +940,12 @@ button:where(:not(.tab-left, .tab-right, [class^=jstb_], [class*=ui-])) {
   cursor: pointer;
   transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
 }
+input[type=submit].mobile-show,
+input[type=button].mobile-show,
+input[type=reset].mobile-show,
+button:where(:not(.tab-left, .tab-right, [class^=jstb_], [class*=ui-])).mobile-show {
+  display: none;
+}
 input[type=submit]:hover,
 input[type=button]:hover,
 input[type=reset]:hover,
