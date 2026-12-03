@@ -927,6 +927,18 @@
   }
 }
 @media screen and (max-width: 899px) {
+  input[type=submit].mobile-hide,
+  input[type=button].mobile-hide,
+  input[type=reset].mobile-hide,
+  button.mobile-hide {
+    display: none;
+  }
+  input[type=submit].mobile-show,
+  input[type=button].mobile-show,
+  input[type=reset].mobile-show,
+  button.mobile-show {
+    display: inline-flex;
+  }
   input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]),
   select,
   textarea {

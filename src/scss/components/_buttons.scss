@@ -31,6 +31,14 @@ button:where(:not(.tab-left, .tab-right, [class^="jstb_"], [class*="ui-"])) {
   cursor: pointer;
   transition: background-color $transitionFast, border-color $transitionFast, color $transitionFast;
 
+  // Redmine rendert manche Buttons doppelt (Tracker, Benutzer, Mein Konto,
+  // Benutzerdefinierte Felder): einen .mobile-hide, einen .mobile-show.
+  // Dessen display: none ist schwächer als display oben – sonst stehen
+  // beide da. Mobil siehe mobile/_forms.scss.
+  &.mobile-show {
+    display: none;
+  }
+
   &:hover {
     color: $buttonSecondaryHoverColor;
     background: $buttonSecondaryHoverBackground;

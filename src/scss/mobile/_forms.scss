@@ -9,6 +9,21 @@
 @use "variables/mobileVariables" as *;
 
 @include mobile {
+  // Doppelte Buttons (.mobile-hide/.mobile-show, siehe components/_buttons.scss):
+  // mobil umgekehrt
+  input[type="submit"],
+  input[type="button"],
+  input[type="reset"],
+  button {
+    &.mobile-hide {
+      display: none;
+    }
+
+    &.mobile-show {
+      display: inline-flex;
+    }
+  }
+
   input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
   select,
   textarea {
