@@ -98,14 +98,14 @@ abbr, span.field-description[title] {
 }
 
 a, a:link, a:visited {
-  color: #0a0a0a;
+  color: var(--branding-link, #0a0a0a);
   text-decoration: none;
   text-underline-offset: 0.2em;
   text-decoration-thickness: 1px;
 }
 
 a:hover, a:active {
-  color: #0a0a0a;
+  color: var(--branding-link-hover, #0a0a0a);
   text-decoration: underline;
 }
 
@@ -1122,6 +1122,10 @@ select[size]:not([size="1"]) {
   background-image: none;
 }
 
+:root {
+  accent-color: var(--branding-primary, #171717);
+}
+
 input[type=checkbox],
 input[type=radio] {
   flex-shrink: 0;
@@ -1150,8 +1154,8 @@ input[type=radio]:focus-visible {
 }
 input[type=checkbox]:checked,
 input[type=radio]:checked {
-  background-color: #171717;
-  border-color: #171717;
+  background-color: var(--branding-primary, #171717);
+  border-color: var(--branding-primary, #171717);
 }
 input[type=checkbox]:disabled,
 input[type=radio]:disabled {
@@ -1163,14 +1167,14 @@ input[type=checkbox] {
   border-radius: 4px;
 }
 input[type=checkbox]:checked {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5l10 -10'/%3E%3C/svg%3E");
+  background-image: var(--branding-primary-check, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5l10 -10'/%3E%3C/svg%3E"));
   background-size: 12px;
 }
 input[type=checkbox]:indeterminate {
-  background-color: #171717;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E");
+  background-color: var(--branding-primary, #171717);
+  background-image: var(--branding-primary-dash, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E"));
   background-size: 12px;
-  border-color: #171717;
+  border-color: var(--branding-primary, #171717);
 }
 
 #sidebar li input:is([type=checkbox], [type=radio]),
@@ -1184,7 +1188,7 @@ input[type=radio] {
   border-radius: 50%;
 }
 input[type=radio]:checked {
-  background-image: radial-gradient(circle, #ffffff 0 3px, transparent 3.5px);
+  background-image: radial-gradient(circle, var(--branding-primary-text, #ffffff) 0 3px, transparent 3.5px);
 }
 
 input[type=file] {

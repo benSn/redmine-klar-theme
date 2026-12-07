@@ -1,4 +1,5 @@
 @use "../../variables" as *;
+@use "../../mixins/iconMasks" as *;
 
 $formControlHeight:       $controlHeight !default;
 $formControlPaddingX:     $spaceSm * 0.8 !default;
@@ -11,7 +12,13 @@ $formControlFocusBorder:  $neutral700 !default;
 $formControlFocusShadow:  inset 0 0 0 $borderWidth $formControlFocusBorder !default;
 $formControlDisabledBg:   $colorBgMuted !default;
 $formPlaceholderColor:    $colorTextPlaceholder !default;
-$formCheckAccent:         $neutral900 !default;
+$formCheckAccent:         $colorPrimary !default;
+// Gewählt: Fläche in der Primärfarbe, Haken/Punkt in ihrer Textfarbe.
+// Ein Hintergrundbild kann die Farbe nicht aus einer Variablen übernehmen –
+// redmine-branding liefert Haken und Strich daher fertig als SVG.
+$formCheckMark:           $colorPrimaryText !default;
+$formCheckIcon:           var(--branding-primary-check, #{iconUrl("check", 3, "white")}) !default;
+$formCheckIndeterminate:  var(--branding-primary-dash, #{iconUrl("minus", 3, "white")}) !default;
 $formCheckSize:           16px !default;
 $formCheckRadius:         4px !default;
 $formCheckBorder:         $colorBorderStrong !default;
