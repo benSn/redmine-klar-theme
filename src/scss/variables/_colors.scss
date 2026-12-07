@@ -93,13 +93,13 @@ $colorAccent:     $yellow500 !default;
 $colorAccentBg:   $yellow100 !default;
 $colorHighlight:  $yellow200 !default;
 
-// Links
-$colorLink:      $neutral950 !default;
-$colorLinkHover: $neutral950 !default;
+// Links; Farbe einstellbar mit redmine-branding (wie die Primärfarbe)
+$colorLink:      var(--branding-link, #{$neutral950}) !default;
+$colorLinkHover: var(--branding-link-hover, #{$neutral950}) !default;
 $colorLinkMuted: $neutral500 !default;
 $colorLinkNew:   $statusErrorText !default;
 
-// Primärfarbe: Primärbuttons, ausgewählter Punkt im Projektmenü.
+// Primärfarbe: Primärbuttons, ausgewählter Punkt im Projektmenü, Checkboxen.
 // Einstellbar mit dem Plugin redmine-branding (Administration → Branding),
 // das sie als CSS-Variablen in den Kopf schreibt; ohne Plugin gelten die
 // Werte des Themes. Als var() – nicht in Sass-Farbfunktionen verwenden.

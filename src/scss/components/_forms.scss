@@ -78,6 +78,11 @@ select[size]:not([size="1"]) {
   background-image: none;
 }
 
+// Übrige native Steuerelemente (Schieberegler, Fortschrittsbalken …)
+:root {
+  accent-color: $formCheckAccent;
+}
+
 // Checkbox und Radio im Stil der Eingabefelder: Rahmen, Radius, Schatten,
 // gewählt dunkle Fläche mit weißem Haken bzw. Punkt, Fokus-Ring wie Felder
 input[type="checkbox"],
@@ -121,14 +126,14 @@ input[type="checkbox"] {
   border-radius: $formCheckRadius;
 
   &:checked {
-    background-image: iconUrl("check", 3, "white");
+    background-image: $formCheckIcon;
     background-size: 12px;
   }
 
   // Teilauswahl (z. B. "alle auswählen" in Listen)
   &:indeterminate {
     background-color: $formCheckAccent;
-    background-image: iconUrl("minus", 3, "white");
+    background-image: $formCheckIndeterminate;
     background-size: 12px;
     border-color: $formCheckAccent;
   }
@@ -147,7 +152,7 @@ input[type="radio"] {
   border-radius: 50%;
 
   &:checked {
-    background-image: radial-gradient(circle, $colorBgCard 0 3px, transparent 3.5px);
+    background-image: radial-gradient(circle, $formCheckMark 0 3px, transparent 3.5px);
   }
 }
 
