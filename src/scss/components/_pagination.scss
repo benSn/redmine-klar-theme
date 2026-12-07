@@ -55,10 +55,18 @@ span.pagination {
   background-color: transparent;
 }
 
+// Redmine färbt das <li> der aktuellen Seite (blaue Fläche, weiße Schrift);
+// sie schien an den runden Ecken des Kästchens durch. Gezeichnet wird nur
+// das innere Kästchen – in der Primärfarbe wie Buttons und Reiter.
+.pagination ul.pages li.current {
+  color: inherit;
+  background-color: transparent;
+}
+
 .pagination ul.pages li.current span {
-  color: $colorTextInverse;
-  background-color: $colorBgInverse;
-  border-color: $colorBgInverse;
+  color: $colorPrimaryText;
+  background-color: $colorPrimary;
+  border-color: $colorPrimary;
 }
 
 .pagination ul.pages li.spacer span {

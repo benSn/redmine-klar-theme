@@ -2242,10 +2242,15 @@ span.pagination {
   background-color: transparent;
 }
 
+.pagination ul.pages li.current {
+  color: inherit;
+  background-color: transparent;
+}
+
 .pagination ul.pages li.current span {
-  color: #ffffff;
-  background-color: #171717;
-  border-color: #171717;
+  color: var(--branding-primary-text, #ffffff);
+  background-color: var(--branding-primary, #171717);
+  border-color: var(--branding-primary, #171717);
 }
 
 .pagination ul.pages li.spacer span {
