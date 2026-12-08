@@ -142,7 +142,7 @@ input[type="checkbox"] {
 // Redmine setzt an einzelnen Stellen eigene Höhen (Seitenleiste 20px,
 // Tabellen "initial") – Kästchen bleibt quadratisch
 #sidebar li input:is([type="checkbox"], [type="radio"]),
-table.list .checkbox input[type="checkbox"],
+table.list .checkbox input:is([type="checkbox"], [type="radio"]),
 #login-form input[type="checkbox"] {
   width: $formCheckSize;
   height: $formCheckSize;

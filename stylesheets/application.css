@@ -1178,7 +1178,7 @@ input[type=checkbox]:indeterminate {
 }
 
 #sidebar li input:is([type=checkbox], [type=radio]),
-table.list .checkbox input[type=checkbox],
+table.list .checkbox input:is([type=checkbox], [type=radio]),
 #login-form input[type=checkbox] {
   width: 16px;
   height: 16px;
